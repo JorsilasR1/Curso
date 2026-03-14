@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Teste</title>
+    <link rel="Stylesheet" href="Style.css"
+</head>
+
+<body>
+    <main>  <h2>Boas-Vindas!</h2>
+    <audio controls="" preload="metadata">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Seu navegador não suporta o elemento de áudio.
+    </audio>
+    <h2>Nosso Vídeo Institucional</h2>
+    <video controls poster="https://via.placeholder.com/640x360.png?text=Video+Institucional" width="640" height="360">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Seu navegador não suporta o elemento de vídeo.
+        <textarea>
+            <button type="enviar mensagem"</button>
+        </textarea>
+    </video>
+</body>
+</html>
+ <h2>Formulário de Contato</h2>
+        <form action="#" method="post">
+            <p>
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </p>
+            <p>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+            </p>
+            <p>
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" pattern="^\(\d{2}\)\s\d{4,5}-\d{4}$">
+            </p>
+            <p>
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="" disabled selected>Selecione um assunto</option>
+                    <option value="geral">Informações Gerais</option>
+                    <option value="suporte">Suporte Técnico</option>
+                    <option value="parceria">Parceria</option>
+                </select>
+            </p>
+            <p>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem aqui..."></textarea>
+            </p>
+            <p>
+                <button type="submit">Enviar Mensagem</button>
+                <button type="reset">Limpar Formulário</button>
+            </p>
+        </form>
